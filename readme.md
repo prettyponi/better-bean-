@@ -1,4 +1,4 @@
-# better  bean 🫘
+# butter  bean 🫘
 
 espresso logging app with live Acaia scale integration !! ><
 
